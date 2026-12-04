@@ -41,12 +41,16 @@ class Settings(BaseSettings):
     embedding_cache_dir: str = "models_cache"
     kb_path: str = "knowledge/kb.json"
     search_top_k: int = Field(default=3, gt=0)
-    search_cutoff: float = 0.60  # best chunk score below this means "I couldn't find that" (no Gemini call)
+    search_cutoff: float = 0.45  # best chunk score below this means "I couldn't find that" (no Gemini call)
+
+    # A best score in this range is "maybe a typo": Gemini fixes the spelling once and we search again.
+    spell_fix_low: float = 0.30
+    spell_fix_high: float = 0.60
 
     # Layer 8 (Gemini). The key is optional so tests and the web page can run without it;
     # without a key every question that reaches this layer is handed to a human.
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
     llm_timeout_seconds: int = Field(default=20, gt=0)
     llm_max_output_tokens: int = Field(default=500, gt=0)
 

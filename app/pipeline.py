@@ -103,10 +103,33 @@ async def handle(msg: IncomingMessage) -> Reply:
         return _stop(message_id, started, "attack", max_chars, flags=flags)
     extra_care = attack.level == "weak"
 
-    if shop_score < settings.search_cutoff:  # Layer 7
-        return _stop(message_id, started, "no_answer", max_chars, flags=flags)
-
     llm = get_llm()
+    spell_calls = 0
+    spell_tokens_in = 0
+    spell_tokens_out = 0
+    if llm is not None and settings.spell_fix_low <= shop_score < settings.spell_fix_high:
+        # Maybe a typo. One cheap Gemini call fixes the spelling, then we search again and keep the better result.
+        # It gets the message with private details already hidden, and its output is only used for searching.
+        spell_calls = 1
+        try:
+            marker = new_secrets()[1]
+            fixed = await asyncio.to_thread(llm.fix_spelling, hidden.text, marker)
+            spell_tokens_in = fixed.tokens_in
+            spell_tokens_out = fixed.tokens_out
+            fixed_text = " ".join(fixed.text.split())[:settings.max_message_chars]
+            if fixed_text != "" and marker not in fixed_text:
+                fixed_vector = (await asyncio.to_thread(embedder.encode, [fixed_text]))[0]
+                fixed_hits = knowledge.search(fixed_vector, settings.search_top_k)
+                if fixed_hits[0].score > shop_score:
+                    hits = fixed_hits
+                    shop_score = fixed_hits[0].score
+        except Exception:
+            pass  # the spelling fix is optional; carry on with the original search
+
+    if shop_score < settings.search_cutoff:  # Layer 7
+        return _stop(message_id, started, "no_answer", max_chars, flags=flags, llm_calls=spell_calls,
+                     tokens_in=spell_tokens_in, tokens_out=spell_tokens_out)
+
     if llm is None:  # no GEMINI_API_KEY: hand over to a human instead of crashing
         return _stop(message_id, started, "needs_human", max_chars, flags=flags, text_sent_to_llm=hidden.text,
                      log_reason="llm_not_configured")
@@ -141,7 +164,8 @@ async def handle(msg: IncomingMessage) -> Reply:
         else:
             fail_reason = checked.reason
 
-    spent = {"flags": flags, "llm_calls": llm_calls, "tokens_in": tokens_in, "tokens_out": tokens_out,
+    spent = {"flags": flags, "llm_calls": llm_calls + spell_calls, "tokens_in": tokens_in + spell_tokens_in,
+             "tokens_out": tokens_out + spell_tokens_out,
              "text_sent_to_llm": hidden.text}
     if good is None:
         return _stop(message_id, started, "needs_human", max_chars, log_reason=fail_reason, **spent)

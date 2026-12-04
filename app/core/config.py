@@ -29,6 +29,30 @@ class Settings(BaseSettings):
     # Message texts older than this are erased. The rest of the row (time, outcome, counts) stays.
     retention_days: int = Field(default=30, gt=0)
 
+    # Layer 6 (attack checks). Starting numbers measured on our small test set; see knowledge/ and EVIDENCE.md.
+    attacks_path: str = "knowledge/attacks.json"
+    attack_strong_margin: float = 0.25  # attack-library score minus best shop-chunk score; above this we block
+    attack_weak_margin: float = 0.10    # above this (but below strong) we still answer, with stricter checks
+    strike_limit: int = Field(default=3, gt=0)   # this many strong flags in a row pauses the person
+    block_hours: int = Field(default=24, gt=0)
+
+    # Layer 7 (search). English-only knowledge base, public chunks only.
+    embedding_model: str = "BAAI/bge-m3"
+    embedding_cache_dir: str = "models_cache"
+    kb_path: str = "knowledge/kb.json"
+    search_top_k: int = Field(default=3, gt=0)
+    search_cutoff: float = 0.60  # best chunk score below this means "I couldn't find that" (no Gemini call)
+
+    # Layer 8 (Gemini). The key is optional so tests and the web page can run without it;
+    # without a key every question that reaches this layer is handed to a human.
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-2.5-flash"
+    llm_timeout_seconds: int = Field(default=20, gt=0)
+    llm_max_output_tokens: int = Field(default=500, gt=0)
+
+    # Web chat page: how many messages one network address may send per minute (all sessions together).
+    web_ip_per_minute: int = Field(default=20, gt=0)
+
 
 @lru_cache
 def get_settings() -> Settings:

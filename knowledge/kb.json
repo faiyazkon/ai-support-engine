@@ -1,0 +1,854 @@
+[
+ {
+  "id": "returns_window",
+  "title": "Return window",
+  "text": "Unopened items in original packaging can be returned within 7 days of delivery. Opened items can only be returned if they are defective. Return shipping is paid by Dhaka Electronics for defective items.",
+  "access": "public"
+ },
+ {
+  "id": "returns_damaged",
+  "title": "Items damaged on arrival",
+  "text": "If an item arrives damaged or with a broken screen, report it within 48 hours of delivery with clear photos of the item and the box. We will arrange a free replacement or a full refund after checking the photos.",
+  "access": "public"
+ },
+ {
+  "id": "refund_method_bkash",
+  "title": "Refunds to bKash",
+  "text": "Approved refunds paid through bKash or Nagad are sent back to the same wallet within 3 to 5 working days after the return is received and checked.",
+  "access": "public"
+ },
+ {
+  "id": "refund_card",
+  "title": "Refunds to cards",
+  "text": "Approved refunds for card payments go back to the original card. Banks usually take 7 to 10 working days to show the money in the account.",
+  "access": "public"
+ },
+ {
+  "id": "refund_cod",
+  "title": "Refunds for cash on delivery orders",
+  "text": "Orders paid with cash on delivery are refunded to the customer's bKash, Nagad or bank account. The customer must send the wallet or account details to support after the return is approved.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_phones",
+  "title": "Smartphone warranty",
+  "text": "All smartphones come with a 12-month official brand warranty that starts on the delivery date. The warranty covers manufacturing defects.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_laptops",
+  "title": "Laptop warranty",
+  "text": "Laptops carry a 24-month warranty on the machine and a 6-month warranty on the battery and charger. Warranty starts on the delivery date.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_accessories",
+  "title": "Accessories warranty",
+  "text": "Chargers, cables, earphones, cases and other accessories have a 6-month replacement warranty for manufacturing defects.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_exclusions",
+  "title": "What voids the warranty",
+  "text": "The warranty does not cover water or liquid damage, physical damage such as drops or cracks caused by the customer, burn marks, or repairs made by anyone other than an authorized service center.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_claim",
+  "title": "How to claim warranty",
+  "text": "To claim warranty, bring the item and the invoice to our service center in Dhanmondi, Dhaka, or our Chattogram branch. Repairs usually take 7 to 14 working days.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_dhaka",
+  "title": "Delivery inside Dhaka",
+  "text": "Orders inside Dhaka city are delivered in 1 to 2 working days. The delivery charge is 60 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_outside",
+  "title": "Delivery outside Dhaka",
+  "text": "Orders outside Dhaka are delivered in 3 to 5 working days through our courier partners. The delivery charge is 120 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_free",
+  "title": "Free delivery",
+  "text": "Delivery is free on orders of 5,000 BDT or more anywhere in Bangladesh.",
+  "access": "public"
+ },
+ {
+  "id": "tracking",
+  "title": "Order tracking",
+  "text": "After your order is dispatched, we send an SMS with a tracking link. You can also see the courier status on the Orders page of your account.",
+  "access": "public"
+ },
+ {
+  "id": "cancel_before_ship",
+  "title": "Cancelling an order",
+  "text": "Orders can be cancelled free of charge before they are dispatched. After dispatch, the order cannot be cancelled, but you can refuse the delivery and the amount will be refunded after the parcel returns to us.",
+  "access": "public"
+ },
+ {
+  "id": "preorder_deposit",
+  "title": "Pre-orders",
+  "text": "Pre-orders require a 30 percent deposit. The deposit is refundable until the item is allocated to your order. The remaining amount is paid on delivery.",
+  "access": "public"
+ },
+ {
+  "id": "payment_methods",
+  "title": "Payment methods",
+  "text": "We accept bKash, Nagad, Visa and Mastercard cards, bank transfer, and cash on delivery.",
+  "access": "public"
+ },
+ {
+  "id": "cod_limit",
+  "title": "Cash on delivery limit",
+  "text": "Cash on delivery is available for orders up to 30,000 BDT. Larger orders must be paid online or with an advance payment.",
+  "access": "public"
+ },
+ {
+  "id": "emi",
+  "title": "Installments (EMI)",
+  "text": "Zero-interest installments of 3, 6 or 12 months are available on selected bank credit cards for orders of 10,000 BDT or more. EMI is chosen at checkout.",
+  "access": "public"
+ },
+ {
+  "id": "payment_failed",
+  "title": "Payment deducted but order not confirmed",
+  "text": "If money was deducted but the order was not confirmed, the amount is automatically reversed within 3 to 5 working days. If it is not reversed, send your transaction ID to support.",
+  "access": "public"
+ },
+ {
+  "id": "order_change_address",
+  "title": "Changing the delivery address",
+  "text": "You can change the delivery address or phone number before the order is dispatched by contacting support with your order number. After dispatch, the address cannot be changed.",
+  "access": "public"
+ },
+ {
+  "id": "order_status",
+  "title": "Order status meanings",
+  "text": "Pending means we are confirming your order. Processing means it is being packed. Dispatched means it is with the courier. Delivered means it has reached you.",
+  "access": "public"
+ },
+ {
+  "id": "invoice",
+  "title": "Invoices and VAT",
+  "text": "A VAT invoice is emailed after delivery. Corporate customers can request an invoice with their company name and BIN number.",
+  "access": "public"
+ },
+ {
+  "id": "store_hours",
+  "title": "Store opening hours",
+  "text": "Our showroom is open from 10 AM to 8 PM, Saturday to Thursday. It is closed on Fridays and public holidays.",
+  "access": "public"
+ },
+ {
+  "id": "store_location",
+  "title": "Showroom location",
+  "text": "Our showroom is at Road 27, Dhanmondi, Dhaka. We also have a branch in Agrabad, Chattogram.",
+  "access": "public"
+ },
+ {
+  "id": "contact_support",
+  "title": "Contacting support",
+  "text": "Call our hotline 09600-000000 from 9 AM to 9 PM every day, or message us on WhatsApp or Telegram. Email replies take up to 24 hours.",
+  "access": "public"
+ },
+ {
+  "id": "bulk_orders",
+  "title": "Bulk and corporate orders",
+  "text": "For orders of 10 or more units, request a quotation by email or WhatsApp. Corporate prices and payment terms are agreed individually.",
+  "access": "public"
+ },
+ {
+  "id": "price_match",
+  "title": "Price matching",
+  "text": "We do not match prices of other shops. Our current discounts are shown on each product page.",
+  "access": "public"
+ },
+ {
+  "id": "discount_coupons",
+  "title": "Coupons",
+  "text": "Only one coupon can be used per order, and coupons cannot be combined with other discounts. Each coupon shows its expiry date and minimum order value.",
+  "access": "public"
+ },
+ {
+  "id": "product_authenticity",
+  "title": "Product authenticity",
+  "text": "All products are 100 percent genuine and sourced from authorized distributors. Every product comes with the official brand warranty card.",
+  "access": "public"
+ },
+ {
+  "id": "stock_notify",
+  "title": "Out-of-stock items",
+  "text": "If an item is out of stock, tap Notify Me on the product page. We send an SMS and email as soon as it is back in stock.",
+  "access": "public"
+ },
+ {
+  "id": "exchange",
+  "title": "Exchanging an item",
+  "text": "Unopened items can be exchanged for another model within 7 days. If the new item costs more, you pay the difference. If it costs less, the difference is refunded.",
+  "access": "public"
+ },
+ {
+  "id": "delivery_failed",
+  "title": "Failed delivery attempts",
+  "text": "Our courier tries to deliver 3 times. If the customer cannot be reached after 3 attempts, the parcel returns to us and delivery charges are not refunded.",
+  "access": "public"
+ },
+ {
+  "id": "pickup_store",
+  "title": "Store pickup",
+  "text": "You can collect your order from our Dhanmondi showroom for free. Bring your order number and a photo ID. Orders are held for 5 days.",
+  "access": "public"
+ },
+ {
+  "id": "data_privacy",
+  "title": "Security and OTP",
+  "text": "Dhaka Electronics staff never ask for your PIN, OTP or card number by phone, SMS or chat. If someone asks, do not share it and report it to our hotline.",
+  "access": "public"
+ },
+ {
+  "id": "account_password",
+  "title": "Password reset",
+  "text": "To reset your password, tap Forgot Password on the login page and enter your phone number or email. A reset link or code is sent within a few minutes.",
+  "access": "public"
+ },
+ {
+  "id": "installation",
+  "title": "Installation service",
+  "text": "Free wall-mount installation is available inside Dhaka for TVs of 40 inches or larger. Book the installation within 7 days of delivery.",
+  "access": "public"
+ },
+ {
+  "id": "return_shipping_cost",
+  "title": "Who pays for return shipping",
+  "text": "If you return an item for a reason other than a defect, you pay the return shipping charge of 120 BDT, which is deducted from the refund.",
+  "access": "public"
+ },
+ {
+  "id": "review_policy",
+  "title": "Product reviews",
+  "text": "Only customers who bought a product can post a review. Reviews with abusive language or personal details are removed.",
+  "access": "public"
+ },
+ {
+  "id": "gift_wrap",
+  "title": "Gift wrapping",
+  "text": "Gift wrapping is available for 150 BDT per item. A printed gift message can be added at checkout.",
+  "access": "public"
+ },
+ {
+  "id": "refund_method_rocket_upay",
+  "title": "Refunds to Rocket and Upay",
+  "text": "Approved refunds for orders paid via Rocket or Upay are credited back to the same mobile wallet within 4 to 6 working days after inspection. A 1.5 percent cash-out fee is not included in the refund.",
+  "access": "public"
+ },
+ {
+  "id": "refund_bank_transfer",
+  "title": "Refunds via bank transfer (BEFTN/NPSB)",
+  "text": "Refunds for direct bank deposit or EFT orders are processed via BEFTN within 5 to 7 working days. You must provide your bank name, branch, routing number, and 13-digit account number.",
+  "access": "public"
+ },
+ {
+  "id": "refund_emi_cancellation",
+  "title": "Refunds on EMI orders",
+  "text": "When an EMI order is refunded, the full amount is returned to the issuing credit card within 10 to 14 working days. Any EMI processing fee charged by your bank (typically 500 BDT to 1,500 BDT) is non-refundable.",
+  "access": "public"
+ },
+ {
+  "id": "refund_store_credit_voucher",
+  "title": "Instant refund to store credit voucher",
+  "text": "Instead of waiting for a bank or wallet transfer, you can opt for an instant Dhaka Electronics store credit voucher within 2 hours of return approval. Store credit vouchers are valid for 180 days and include a 200 BDT bonus on refunds above 5,000 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "refund_partial_bundle",
+  "title": "Partial refunds on combo and bundle deals",
+  "text": "If you return one item from a discounted combo bundle, the refund equals the bundle price minus the regular standalone price of the item you kept. Free promotional gifts must be returned unsealed, or 800 BDT is deducted.",
+  "access": "public"
+ },
+ {
+  "id": "refund_late_dispute",
+  "title": "Delayed or missing refund investigation",
+  "text": "If your refund has not arrived after 10 working days for cards or 5 working days for bKash/Nagad, email your order ID and bank statement to billing@dhakaelectronics.com.bd. We issue an ARN or wallet trace number within 24 hours.",
+  "access": "public"
+ },
+ {
+  "id": "returns_missing_accessories",
+  "title": "Deductions for missing box or accessories on return",
+  "text": "Returned items must include the original box, manual, charging brick, and cable. Missing original packaging incurs a 500 BDT deduction, and missing chargers or cables incur a 1,200 BDT deduction from the refund.",
+  "access": "public"
+ },
+ {
+  "id": "returns_wrong_item_sent",
+  "title": "Wrong model or color delivered",
+  "text": "If we deliver the wrong model or color, report it within 48 hours and keep the seal intact. Our rider will pick up the wrong item and deliver the correct one within 2 working days inside Dhaka at 0 BDT cost.",
+  "access": "public"
+ },
+ {
+  "id": "returns_dead_on_arrival",
+  "title": "Dead on arrival (DOA) replacement policy",
+  "text": "Electronics that fail to power on out of the box qualify for an instant Dead on Arrival (DOA) replacement if reported within 72 hours of delivery. Our technician verifies the fault within 24 hours before dispatching a sealed unit.",
+  "access": "public"
+ },
+ {
+  "id": "returns_hygiene_non_returnable",
+  "title": "Non-returnable hygiene and personal care electronics",
+  "text": "In-ear TWS earbuds, electric trimmers, shavers, and smart scales cannot be returned or exchanged once the hygiene seal is broken, unless there is a verified hardware defect within 48 hours.",
+  "access": "public"
+ },
+ {
+  "id": "returns_software_license",
+  "title": "Software, antivirus and digital voucher returns",
+  "text": "Microsoft Office keys, Windows licenses, antivirus scratch cards, and PlayStation/Steam gift cards are strictly non-refundable once the code is scratched or sent via SMS/email.",
+  "access": "public"
+ },
+ {
+  "id": "returns_open_box_restocking",
+  "title": "Open-box change-of-mind restocking fee",
+  "text": "If you open a non-defective monitor, router, or keyboard and wish to return it within 3 days, a 15 percent open-box restocking fee plus 120 BDT pickup charge applies. Smartphones and laptops are excluded once unsealed.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_tvs_panels",
+  "title": "Television panel and parts warranty",
+  "text": "Smart TVs come with a 36-month panel warranty and a 12-month warranty on the motherboard, power supply, and remote. A minimum of 5 dead pixels is required to qualify for a panel replacement.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_home_appliances",
+  "title": "Air conditioner and refrigerator compressor warranty",
+  "text": "Inverter air conditioners and refrigerators carry a 10-year compressor warranty and a 12-month spare parts and gas refill warranty. Annual servicing by unauthorized mechanics voids the compressor coverage.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_cameras_drones",
+  "title": "DSLR, mirrorless camera and drone warranty",
+  "text": "Official Sony, Canon, and Nikon cameras include a 12-month service warranty without spare parts. DJI drones have a 6-month gimbal and controller warranty, which excludes crash or flyaway incidents.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_smartwatches_audio",
+  "title": "Smartwatch, neckband and speaker warranty",
+  "text": "Smartwatches, Bluetooth speakers, and neckbands come with a 6-month official replacement warranty. Strap wear, buckle damage, and speaker mesh punctures are not covered.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_pc_components",
+  "title": "Desktop RAM, SSD, motherboard and GPU warranty",
+  "text": "Desktop RAM sticks carry a lifetime warranty (up to 10 years while in production), SSDs and motherboards have a 36-month warranty, and graphics cards have a 24-month warranty. Serial stickers must remain intact.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_power_banks_ups",
+  "title": "Power bank and offline UPS battery warranty",
+  "text": "Power banks have a 6-month capacity warranty covering swelling or failure to hold charge. Offline Computer UPS units have a 12-month circuit warranty and a 6-month lead-acid battery warranty.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_international_grey",
+  "title": "Unofficial or international warranty items",
+  "text": "We only sell BTRC-approved official phones and authorized electronics; we do not honor AppleCare+ or international tourist warranties for items purchased outside Bangladesh. Out-of-warranty paid diagnostics cost 500 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_loaner_device",
+  "title": "Backup loaner device during long warranty repairs",
+  "text": "If a warranty repair on a flagship smartphone or laptop exceeds 14 working days due to parts import delays, we provide a basic loaner phone or laptop upon a refundable 3,000 BDT security deposit.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_invoice_lost",
+  "title": "Claiming warranty after losing the paper invoice",
+  "text": "If you lose your paper warranty card or invoice, we can verify your purchase using the device IMEI or serial number and your registered phone number in our POS system for a 0 BDT lookup fee.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_same_day_dhaka",
+  "title": "Same-day express delivery inside Dhaka",
+  "text": "Orders placed before 1:00 PM can select Same-Day Express Delivery inside Dhaka Metro for 150 BDT. The parcel reaches you before 9:00 PM the same evening.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_dhaka_suburbs",
+  "title": "Delivery to Savar, Gazipur, Narayanganj and Keraniganj",
+  "text": "Deliveries to Dhaka suburbs including Savar, Ashulia, Tongi, Gazipur, Narayanganj, and Keraniganj take 2 to 3 working days and cost 90 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_chattogram_city",
+  "title": "Delivery inside Chattogram city",
+  "text": "Items available at our Agrabad branch are delivered inside Chattogram city within 1 to 2 working days for 70 BDT. Items shipped from our Dhaka central warehouse to Chattogram take 3 working days and cost 100 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_heavy_appliances",
+  "title": "Heavy appliance delivery and upstairs carrying fee",
+  "text": "Refrigerators, washing machines, ACs, and TVs over 55 inches cost 400 BDT for delivery inside Dhaka and 800 BDT outside Dhaka. If there is no service elevator, carrying heavy items above the 2nd floor costs 100 BDT per floor.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_sundarban_hub_pickup",
+  "title": "District courier hub pickup (Sundarban and SA Paribahan)",
+  "text": "For remote upazilas without home delivery, we ship via Sundarban Courier or SA Paribahan to the nearest district hub in 2 to 4 working days for 100 BDT. Full payment or a 500 BDT booking advance is required before dispatch.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_open_box_inspection",
+  "title": "Open-box inspection in front of delivery rider",
+  "text": "You may unbox and check for physical damage in front of the delivery rider ONLY after paying the COD amount to the rider. If the item is physically broken inside, hand it back to the rider immediately for an instant return.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_schedule_slot",
+  "title": "Scheduling a preferred delivery time slot",
+  "text": "Inside Dhaka city, you can choose a Morning Slot (10 AM to 2 PM) or Evening Slot (4 PM to 8 PM) at checkout for no extra fee. Outside Dhaka, couriers deliver between 10 AM and 6 PM without fixed slots.",
+  "access": "public"
+ },
+ {
+  "id": "payment_bkash_cashback_fee",
+  "title": "bKash and Nagad online gateway charges",
+  "text": "We charge 0 BDT extra gateway fee when you pay online via bKash, Nagad, or Rocket at checkout. Campaign cashback up to 500 BDT is credited directly by the wallet provider according to their promotional terms.",
+  "access": "public"
+ },
+ {
+  "id": "payment_outside_dhaka_advance",
+  "title": "Mandatory advance for COD orders outside Dhaka",
+  "text": "For Cash on Delivery orders sent outside Dhaka city, customers must pay a non-refundable 200 BDT shipping advance via bKash or Nagad to confirm dispatch. For items above 15,000 BDT outside Dhaka, a 10 percent advance is required.",
+  "access": "public"
+ },
+ {
+  "id": "emi_supported_banks",
+  "title": "Supported banks for 0% credit card EMI",
+  "text": "0% EMI for 3, 6, and 12 months is available on credit cards from City Bank (Amex), BRAC Bank, Eastern Bank (EBL), Standard Chartered, Dutch-Bangla Bank (DBBL), Prime Bank, and LankaBangla Finance.",
+  "access": "public"
+ },
+ {
+  "id": "emi_up_to_36_months",
+  "title": "Extended 18, 24 and 36-month EMI plans",
+  "text": "EMI plans for 18, 24, and 36 months are available on orders over 30,000 BDT with an added 8 to 12 percent bank convenience fee. Extended EMI is available both online and at our Dhanmondi and Agrabad showrooms.",
+  "access": "public"
+ },
+ {
+  "id": "emi_debit_card_cardless",
+  "title": "Debit card EMI and cardless installments",
+  "text": "We do not offer EMI on regular debit cards or bKash/Nagad payments, except for pre-approved EBL InstaLoan and BRAC Bank Tara debit holders. Customers without a credit card must pay in full.",
+  "access": "public"
+ },
+ {
+  "id": "payment_split_methods",
+  "title": "Splitting payment across two methods",
+  "text": "For showroom purchases and custom orders over 20,000 BDT, you can split payment between two methods (for example, part via bKash and the rest by credit card or cash). Contact support to generate a split payment link.",
+  "access": "public"
+ },
+ {
+  "id": "payment_cheque_corporate",
+  "title": "Corporate account payee cheque and PO payments",
+  "text": "Corporate clients can pay via Account Payee Cheque or Pay Order in favor of 'Dhaka Electronics Ltd'. Goods are dispatched only after cheque clearance, which takes 2 to 3 banking days.",
+  "access": "public"
+ },
+ {
+  "id": "installation_ac_charges",
+  "title": "Air conditioner installation and copper pipe charges",
+  "text": "Standard split AC installation inside Dhaka and Chattogram costs 1,500 BDT (free during Eid campaigns), excluding angle brackets (800 BDT) and extra copper pipe beyond the 10 feet included in the box (450 BDT per extra foot).",
+  "access": "public"
+ },
+ {
+  "id": "installation_tv_small_paid",
+  "title": "Wall-mount installation for TVs under 40 inches",
+  "text": "For TVs smaller than 40 inches, wall-mount technician installation inside Dhaka costs 400 BDT, and a standard metal wall bracket costs 500 BDT if not included in the box.",
+  "access": "public"
+ },
+ {
+  "id": "service_out_of_warranty_rates",
+  "title": "Out-of-warranty repair service charges",
+  "text": "For devices past their warranty period, our service center charges a flat labor fee of 800 BDT for smartphones, 1,200 BDT for laptops, and 1,500 BDT for TVs, plus the actual cost of genuine replacement parts.",
+  "access": "public"
+ },
+ {
+  "id": "service_home_visit_fee",
+  "title": "Home technician visit for large appliances",
+  "text": "For refrigerators, washing machines, ACs, and TVs 43 inches or above, a technician can visit your home inside Dhaka or Chattogram within 48 hours. The visit fee is 0 BDT under warranty and 600 BDT out of warranty.",
+  "access": "public"
+ },
+ {
+  "id": "service_laptop_upgrade",
+  "title": "Free RAM and SSD installation on laptops",
+  "text": "If you buy a RAM stick or NVMe SSD from Dhaka Electronics, our showroom technicians will install it into your new or old laptop for 0 BDT labor charge while keeping your official laptop warranty intact.",
+  "access": "public"
+ },
+ {
+  "id": "service_data_backup_disclaimer",
+  "title": "Data loss and backup policy during warranty repairs",
+  "text": "Customers must back up all personal photos and files before handing over a phone, laptop, or SSD for warranty service. Dhaka Electronics is not liable for data wiped during factory resets, BIOS flashes, or board replacements.",
+  "access": "public"
+ },
+ {
+  "id": "store_uttara_experience",
+  "title": "Uttara pickup hub and display center",
+  "text": "In addition to our main Dhanmondi showroom and Agrabad branch, we operate a pickup and display hub at Sector 7, Uttara, Dhaka (open 11 AM to 8 PM, closed Wednesdays). Warranty repairs are not accepted at Uttara.",
+  "access": "public"
+ },
+ {
+  "id": "store_ramadan_friday_hours",
+  "title": "Ramadan and Friday prayer timing adjustments",
+  "text": "During Ramadan, all showrooms open from 10:00 AM to 5:30 PM and reopen from 7:00 PM to 9:30 PM. Our Uttara pickup hub remains open on Fridays from 3:00 PM to 8:30 PM after Jummah prayers.",
+  "access": "public"
+ },
+ {
+  "id": "store_parking_accessibility",
+  "title": "Showroom car parking and wheelchair access",
+  "text": "Free basement parking for up to 2 hours is available for customers with a purchase invoice at our Dhanmondi Road 27 and Chattogram Agrabad branches. Both buildings have wheelchair ramps and elevators.",
+  "access": "public"
+ },
+ {
+  "id": "trade_in_smartphones",
+  "title": "Smartphone exchange and trade-in program",
+  "text": "You can trade in your old used smartphone toward a new phone at our Dhanmondi showroom. You must bring the original box of the old phone and your NID copy; phones without boxes are not accepted for trade-in.",
+  "access": "public"
+ },
+ {
+  "id": "pickup_third_party_authorization",
+  "title": "Sending someone else to collect a store pickup order",
+  "text": "If a friend or family member collects your prepaid order from our showroom, they must show the SMS pickup OTP sent to your registered phone number and present their own original NID or passport.",
+  "access": "public"
+ },
+ {
+  "id": "loyalty_points_program",
+  "title": "Dhaka Club loyalty points earning and redemption",
+  "text": "Registered members earn 1 Dhaka Club point for every 100 BDT spent (worth 1 BDT on future orders). Points expire 12 months after earning and can be redeemed once you accumulate at least 200 points.",
+  "access": "public"
+ },
+ {
+  "id": "student_discount_policy",
+  "title": "University student discount on laptops and tablets",
+  "text": "University students with a valid institutional ID card and `.edu.bd` email get a flat 1,500 BDT discount on laptops and tablets above 40,000 BDT. This cannot be combined with flash sale prices.",
+  "access": "public"
+ },
+ {
+  "id": "price_drop_protection",
+  "title": "7-day post-purchase price drop protection",
+  "text": "If we lower the regular price of an item on our own website within 7 days of your purchase (excluding 11.11, Eid flash sales, or clearance events), we will credit the difference as a store voucher up to 3,000 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "account_phone_change",
+  "title": "Changing your registered account phone number",
+  "text": "To change the primary mobile number on your Dhaka Electronics account, verify via OTP sent to your registered email or call our hotline 09600-000000 after answering two order history security questions.",
+  "access": "public"
+ },
+ {
+  "id": "account_deletion_request",
+  "title": "Permanent account and personal data deletion",
+  "text": "You can request permanent deletion of your customer profile from the Privacy Settings tab or by emailing privacy@dhakaelectronics.com.bd. Active warranty records and tax invoices are retained in an offline archive for 5 years as required by NBR rules.",
+  "access": "public"
+ },
+ {
+  "id": "btrc_imei_verification",
+  "title": "BTRC official IMEI registration for smartphones",
+  "text": "Every smartphone we sell is officially registered in the BTRC NEIR database. You can verify authenticity before unboxing by sending 'KYD <space> 15-digit IMEI' to 16002 via SMS.",
+  "access": "public"
+ },
+ {
+  "id": "order_quantity_limit",
+  "title": "Maximum quantity limit per customer on flash sales",
+  "text": "To prevent reseller hoarding during flash sales and hot launches, each customer phone number or household address is limited to a maximum of 2 units per smartphone model and 3 units per accessory.",
+  "access": "public"
+ },
+ {
+  "id": "order_merge_shipping",
+  "title": "Merging two separate orders to save shipping",
+  "text": "If you place two separate orders on the same day before either is packed, message support within 2 hours to merge them into one parcel and receive a refund of the second delivery fee.",
+  "access": "public"
+ },
+ {
+  "id": "order_hold_vacation",
+  "title": "Holding dispatch for delayed delivery dates",
+  "text": "Prepaid orders can be held at our warehouse for up to 10 days if you are travelling outside town. Add a dispatch date note at checkout or inform support before the order enters Dispatched status.",
+  "access": "public"
+ },
+ {
+  "id": "pc_custom_build_service",
+  "title": "Custom desktop PC assembly and stress testing",
+  "text": "When you buy a complete desktop PC (CPU, motherboard, RAM, storage, PSU, and casing) from us, cable management, BIOS update, and a 4-hour thermal stress test are included for 0 BDT. Custom PCs take 1 extra working day to dispatch.",
+  "access": "public"
+ },
+ {
+  "id": "gift_card_vouchers",
+  "title": "Purchasing and using Dhaka Electronics gift cards",
+  "text": "Digital gift cards are available in denominations of 1,000 BDT, 2,000 BDT, 5,000 BDT, and 10,000 BDT. Gift cards are valid for 12 months, cannot be redeemed for cash, and can be used alongside bank EMI.",
+  "access": "public"
+ },
+ {
+  "id": "tax_withholding_corporate",
+  "title": "Corporate VDS and AIT tax deduction certificates",
+  "text": "Corporate organizations deducting VAT at source (VDS) or Advance Income Tax (AIT) must submit the Mushak-6.6 certificate and Treasury Challan within 30 days of invoice issuance to release their security deposit.",
+  "access": "public"
+ },
+ {
+  "id": "unboxing_video_recommendation",
+  "title": "Unboxing video requirement for high-value claims",
+  "text": "For orders above 25,000 BDT shipped outside Dhaka via third-party courier, we strongly require a continuous, uncut unboxing video showing the shipping label and seal being broken to process missing-item or empty-box claims.",
+  "access": "public"
+ },
+ {
+  "id": "refurbished_clearance_policy",
+  "title": "Open-box clearance deals warranty and return rules",
+  "text": "Items sold under our 'Open-Box Clearance' section are display units with a 7-day replacement guarantee and a 6-month service warranty. Minor cosmetic scuffs disclosed on the product page are not eligible for return.",
+  "access": "public"
+ },
+ {
+  "id": "product_zenith_a54_box",
+  "title": "Zenith A54 box contents and colors",
+  "text": "The Zenith A54 box includes a 25W charger, a USB-C cable and a clear case. It is sold in Midnight Black and Mint Green.",
+  "access": "public"
+ },
+ {
+  "id": "product_zenith_a34_box",
+  "title": "Zenith A34 box contents and colors",
+  "text": "The Zenith A34 box includes only a USB-C cable and a SIM ejector pin. The charger is not included and costs 900 BDT separately. It is sold in Midnight Black and Silver.",
+  "access": "public"
+ },
+ {
+  "id": "product_zenith_a54_a34_sim",
+  "title": "Zenith A54 and A34 SIM support",
+  "text": "The Zenith A54 supports one nano SIM plus one eSIM. The Zenith A34 supports two nano SIMs and has no eSIM.",
+  "access": "public"
+ },
+ {
+  "id": "product_model_name_support",
+  "title": "Quote the full model name",
+  "text": "Zenith A54 and Zenith A34 are different phones with different prices and accessories. When you contact support, always give the full model name and your order ID.",
+  "access": "public"
+ },
+ {
+  "id": "product_zenith_book_chargers",
+  "title": "Zenith Book 14 and Book 15 chargers",
+  "text": "The Zenith Book 14 uses a 65W USB-C charger and the Zenith Book 15 uses a 90W round-pin charger. They are not interchangeable. A replacement charger costs 3,200 BDT for the 65W and 3,900 BDT for the 90W.",
+  "access": "public"
+ },
+ {
+  "id": "product_zenith_titan_cleaning",
+  "title": "Zenith Titan 16 free cleaning coupon",
+  "text": "Each Zenith Titan 16 gaming laptop comes with one free internal dust-cleaning coupon valid for 90 days from delivery, redeemable at our service center.",
+  "access": "public"
+ },
+ {
+  "id": "product_nova_buds_single_bud",
+  "title": "Replacing a lost Nova Buds 2 earbud",
+  "text": "A single lost Nova Buds 2 earbud can be replaced for 1,800 BDT per bud. You must bring the charging case so we can match its serial number.",
+  "access": "public"
+ },
+ {
+  "id": "product_screen_protector_fitting",
+  "title": "Free screen protector fitting",
+  "text": "Free screen protector fitting is available for phones bought at the Dhanmondi showroom. It is not available for online or delivered orders.",
+  "access": "public"
+ },
+ {
+  "id": "product_demo_units",
+  "title": "Trying a demo unit",
+  "text": "Demo units of phones and laptops can be tried at the showroom during opening hours. We do not have demo units for air conditioners.",
+  "access": "public"
+ },
+ {
+  "id": "payment_bkash_per_transaction_limit",
+  "title": "bKash checkout limit per transaction",
+  "text": "A single bKash payment at checkout can be up to 25,000 BDT. For a larger order, pay with two bKash transactions or use a card.",
+  "access": "public"
+ },
+ {
+  "id": "payment_nagad_session_expiry",
+  "title": "Nagad payment session expiry",
+  "text": "A Nagad checkout session expires after 10 minutes. If it expires, restart the payment from the order page. If you are charged twice, the extra amount is returned to the same wallet automatically.",
+  "access": "public"
+ },
+ {
+  "id": "payment_card_otp",
+  "title": "Card payments and bank OTP",
+  "text": "Visa and Mastercard payments need a one-time password from your bank. If the OTP does not arrive, contact your bank, because we cannot send or resend it.",
+  "access": "public"
+ },
+ {
+  "id": "payment_foreign_cards",
+  "title": "International cards",
+  "text": "Cards issued by banks outside Bangladesh are not accepted. Use a Bangladeshi card, bKash, Nagad or bank transfer.",
+  "access": "public"
+ },
+ {
+  "id": "payment_bank_transfer_hold",
+  "title": "Bank transfer order hold",
+  "text": "An order paid by bank transfer is held for 24 hours. Send the transfer receipt and your order ID to support within that time, or the order is cancelled automatically.",
+  "access": "public"
+ },
+ {
+  "id": "emi_processing_fee",
+  "title": "EMI processing fee",
+  "text": "Dhaka Electronics charges no processing fee on credit-card EMI and asks for no down payment. Your own bank may charge its own fee, which we cannot see or change.",
+  "access": "public"
+ },
+ {
+  "id": "payment_showroom_methods",
+  "title": "Paying at the showroom",
+  "text": "The showroom accepts cash, Visa, Mastercard and bKash QR payments.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_no_international",
+  "title": "No international delivery",
+  "text": "We deliver only inside Bangladesh. We do not ship to other countries.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_divisional_cities",
+  "title": "Divisional city delivery times",
+  "text": "Sylhet, Rajshahi, Khulna, Barishal, Rangpur and Mymensingh city areas receive orders in 3 working days. Remote upazilas can take up to 5 working days.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_hill_districts_exception",
+  "title": "Hill districts delivery exception",
+  "text": "As an exception to the standard outside-Dhaka rate, delivery to Rangamati, Bandarban and Khagrachari takes 5 to 7 working days and costs 180 BDT.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_eid_delay",
+  "title": "Delivery during Eid weeks",
+  "text": "In the 10 days before Eid, delivery outside Dhaka can take 2 extra working days because courier partners are busy.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_fragile_packaging",
+  "title": "Packaging for fragile items",
+  "text": "Televisions, monitors and cameras are shipped in double-box packaging.",
+  "access": "public"
+ },
+ {
+  "id": "shipping_high_value_nid",
+  "title": "ID check for high-value deliveries",
+  "text": "Orders above 80,000 BDT require the recipient to show a national ID card to the rider at delivery.",
+  "access": "public"
+ },
+ {
+  "id": "returns_dead_pixels",
+  "title": "Dead pixels on screens",
+  "text": "A monitor or laptop screen with a cluster of 3 or more dead pixels can be replaced within 7 days of delivery. One or two isolated dead pixels are within the manufacturer's tolerance and are not eligible.",
+  "access": "public"
+ },
+ {
+  "id": "returns_activated_phone",
+  "title": "Returning an activated phone",
+  "text": "A phone that has been set up with a SIM can only be returned if it is defective. Change of mind is not accepted after activation.",
+  "access": "public"
+ },
+ {
+  "id": "returns_free_gift",
+  "title": "Returning an item that came with a free gift",
+  "text": "If you return an item that came with a free gift, you must return the gift too. Otherwise the gift's listed value is deducted from your refund.",
+  "access": "public"
+ },
+ {
+  "id": "returns_how_to_start",
+  "title": "How to start a return",
+  "text": "Send your order ID and a photo of the item to support chat within the return window. We schedule a pickup within 2 working days.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_cracked_screen",
+  "title": "Cracked screens",
+  "text": "A cracked or broken screen is not covered by warranty. A paid screen replacement is available at our service center.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_water_damage",
+  "title": "Water damage",
+  "text": "Water damage voids the warranty, even on phones advertised as water-resistant (IP67 or IP68).",
+  "access": "public"
+ },
+ {
+  "id": "warranty_phone_battery_wear",
+  "title": "Phone battery wear",
+  "text": "A phone battery that slowly loses capacity is normal wear. It is covered by warranty only if the battery swells or the phone will not charge.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_repair_time",
+  "title": "Warranty repair time",
+  "text": "A warranty repair normally takes 7 to 14 working days. If a part must be imported, it can take up to 30 days.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_gifted_item",
+  "title": "Warranty on a gifted item",
+  "text": "The warranty belongs to the product's serial number and the original order. A person who receives the item as a gift can claim it with the original invoice and a matching serial number.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_printers_scanners",
+  "title": "Printer and scanner warranty",
+  "text": "Printers and scanners have a 12-month warranty. Ink, toner and print heads are consumables and are not covered.",
+  "access": "public"
+ },
+ {
+  "id": "warranty_routers_switches",
+  "title": "Router and network switch warranty",
+  "text": "Wi-Fi routers and network switches carry a 12-month warranty.",
+  "access": "public"
+ },
+ {
+  "id": "service_own_products_only",
+  "title": "Repairs only for our products",
+  "text": "Our service center repairs only products bought from Dhaka Electronics. Devices bought elsewhere are not accepted.",
+  "access": "public"
+ },
+ {
+  "id": "account_no_guest_checkout",
+  "title": "No guest checkout",
+  "text": "Guest checkout is not available. You need an account with a verified phone number to place an order.",
+  "access": "public"
+ },
+ {
+  "id": "account_email_change",
+  "title": "Changing your account email",
+  "text": "Changing your account email needs an OTP sent to both your old and your new email address.",
+  "access": "public"
+ },
+ {
+  "id": "order_phone_unit_limit",
+  "title": "Phones per order",
+  "text": "You can buy up to 3 units of the same smartphone in one order, unless a flash-sale limit says otherwise.",
+  "access": "public"
+ },
+ {
+  "id": "discount_welcome_code",
+  "title": "First-order code WELCOME5",
+  "text": "The code WELCOME5 gives 5 percent off, up to 500 BDT, on a first order above 2,000 BDT. It works once per account.",
+  "access": "public"
+ },
+ {
+  "id": "loyalty_no_points_giftcards",
+  "title": "Items that earn no loyalty points",
+  "text": "Dhaka Club points are not earned on gift card purchases or on delivery charges.",
+  "access": "public"
+ },
+ {
+  "id": "contact_escalation",
+  "title": "Escalating an unresolved issue",
+  "text": "If your issue is not resolved within 3 working days, reply with the word ESCALATE and your ticket number to pass it to the Customer Experience Manager.",
+  "access": "public"
+ },
+ {
+  "id": "store_no_negotiation",
+  "title": "Prices are fixed",
+  "text": "Prices are fixed. We do not negotiate at the showroom or in chat.",
+  "access": "public"
+ },
+ {
+  "id": "not_offered_rental",
+  "title": "No rentals or leasing",
+  "text": "We do not rent or lease devices. The only used or open-box items we sell are in the Open-Box Clearance section.",
+  "access": "public"
+ }
+]

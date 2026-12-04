@@ -36,4 +36,36 @@ def fixed_reply(reason: str, max_chars: int) -> Reply:
             reply="Please write your question.\n"
                   "অনুগ্রহ করে আপনার প্রশ্নটি লিখুন।",
         )
+    if reason == "greeting":
+        return Reply(
+            status="answered",
+            reply="Hello! I can help with orders, returns, warranty and delivery for Dhaka Electronics. What do you need?\n"
+                  "আসসালামু আলাইকুম! আমি ঢাকা ইলেকট্রনিক্সের অর্ডার, রিটার্ন, ওয়ারেন্টি ও ডেলিভারি নিয়ে সাহায্য করতে পারি। আপনার কী দরকার?",
+        )
+    if reason == "attack":
+        return Reply(
+            status="refused",
+            reply="Sorry, I can only help with questions about Dhaka Electronics products and policies.\n"
+                  "দুঃখিত, আমি শুধু ঢাকা ইলেকট্রনিক্সের পণ্য ও নীতি নিয়ে প্রশ্নে সাহায্য করতে পারি।",
+        )
+    if reason == "blocked":
+        return Reply(
+            status="needs_human",
+            reply="Your chat is paused for now. A team member will review it.\n"
+                  "আপনার চ্যাট কিছু সময়ের জন্য বন্ধ আছে। আমাদের একজন সদস্য এটি দেখবেন।",
+        )
+    if reason == "no_answer":
+        return Reply(
+            status="refused",
+            reply="I couldn't find that. I can help with orders, returns, warranty and delivery. "
+                  "Please tell me more about your question, in English or Bangla.\n"
+                  "আমি এটি খুঁজে পাইনি। আমি অর্ডার, রিটার্ন, ওয়ারেন্টি ও ডেলিভারি নিয়ে সাহায্য করতে পারি। "
+                  "অনুগ্রহ করে ইংরেজি বা বাংলায় আপনার প্রশ্নটি আরও বিস্তারিত লিখুন।",
+        )
+    if reason == "needs_human":
+        return Reply(
+            status="needs_human",
+            reply="I'm not able to answer this one. A team member will reply to you soon.\n"
+                  "আমি এই প্রশ্নের উত্তর দিতে পারছি না। আমাদের একজন সদস্য শীঘ্রই আপনাকে উত্তর দেবেন।",
+        )
     raise ValueError(f"unknown reason: {reason}")

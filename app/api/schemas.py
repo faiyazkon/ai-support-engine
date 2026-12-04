@@ -24,3 +24,17 @@ class IncomingMessage(BaseModel):
 class Reply(BaseModel):
     status: Literal["answered", "refused", "needs_human", "error"]
     reply: str
+
+
+class WebMessage(BaseModel):
+    """What the web chat page sends. No channel and no user ID: the server decides those from the session cookie."""
+    model_config = ConfigDict(extra="forbid")
+
+    text: str = Field(min_length=1)
+
+    @field_validator("text")
+    @classmethod
+    def text_not_blank(cls, v: str) -> str:
+        if not v.strip():
+            raise ValueError("text must not be blank")
+        return v

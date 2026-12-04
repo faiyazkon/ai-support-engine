@@ -72,3 +72,27 @@ def purge_old_texts(days: int, now: datetime | None = None) -> int:
             .values(original_text=None, text_sent_to_llm=None, reply_text=None)
         )
         return result.rowcount
+
+
+def is_blocked(user_key: str, now: datetime | None = None) -> bool:
+    """True while this person's chat is paused because of too many strong attack flags."""
+    now = now or utcnow()
+    with get_session_factory()() as session:
+        user = session.get(User, user_key)
+        if user is None:
+            return False
+        if user.blocked_until is None:
+            return False
+        return user.blocked_until > now
+
+
+def add_strike(user_key: str, strike_limit: int, block_hours: int, now: datetime | None = None) -> int:
+    """One more strong attack flag for this person. Every `strike_limit` strikes pauses the chat for `block_hours`.
+    Returns the new strike total."""
+    now = now or utcnow()
+    with get_session_factory()() as session, session.begin():
+        user = session.get(User, user_key)
+        user.strike_count += 1
+        if user.strike_count % strike_limit == 0:
+            user.blocked_until = now + timedelta(hours=block_hours)
+        return user.strike_count
